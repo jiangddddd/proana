@@ -1,0 +1,103 @@
+.login-screen {
+  min-height: 100vh;
+  padding: 56rpx 32rpx 48rpx;
+  background: #f7f8f6;
+  color: #17232e;
+}
+
+.brand-panel {
+  min-height: 420rpx;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48rpx 36rpx;
+  border: 1rpx solid #dcebe2;
+  border-radius: 16rpx;
+  background: #f0f7f3;
+}
+
+.brand-mark {
+  width: 96rpx;
+  height: 96rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16rpx;
+  background: #ffffff;
+  color: #1c7c5b;
+  font-size: 34rpx;
+  font-weight: 840;
+}
+
+.brand-name {
+  margin-top: 42rpx;
+  font-size: 66rpx;
+  font-weight: 860;
+  letter-spacing: 0;
+}
+
+.brand-line {
+  margin-top: 12rpx;
+  font-size: 34rpx;
+  font-weight: 780;
+  color: #1c7c5b;
+}
+
+.brand-copy {
+  width: auto;
+  margin-top: 24rpx;
+  color: #5f6f67;
+  font-size: 27rpx;
+  line-height: 1.65;
+}
+
+.login-card {
+  margin-top: 24rpx;
+  padding: 30rpx;
+  border: 1rpx solid #e7ece8;
+  border-radius: 16rpx;
+  background: #ffffff;
+  box-shadow: 0 10rpx 28rpx rgba(23, 35, 46, 0.05);
+}
+
+.field-label {
+  color: #17232e;
+  font-size: 24rpx;
+  font-weight: 760;
+}
+
+.base-input {
+  height: 88rpx;
+  margin-top: 14rpx;
+  padding: 0 24rpx;
+  border: 1rpx solid #e1e8e3;
+  border-radius: 14rpx;
+  background: #f8faf8;
+  color: #17232e;
+  font-size: 27rpx;
+}
+
+.field-help {
+  margin-top: 12rpx;
+  color: #75808a;
+  font-size: 23rpx;
+}
+
+.login-btn {
+  margin-top: 34rpx;
+  background: #1c7c5b;
+}
+
+.preview-btn {
+  margin-top: 18rpx;
+  color: #17232e;
+  border-color: #dfe7e2;
+  background: #ffffff;
+}
+
+.error-text {
+  margin-top: 20rpx;
+  color: #e11d48;
+  font-size: 24rpx;
+  line-height: 1.5;
+}

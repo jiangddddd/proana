@@ -1,0 +1,83 @@
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 24rpx;
+  padding: 34rpx 30rpx;
+  border: 1rpx solid #dcebe2;
+  border-radius: 16rpx;
+  background: #ffffff;
+  color: #17232e;
+  box-shadow: 0 10rpx 28rpx rgba(23, 35, 46, 0.05);
+}
+
+.avatar {
+  width: 92rpx;
+  height: 92rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16rpx;
+  background: #e7f3ed;
+  color: #1c7c5b;
+  font-size: 34rpx;
+  font-weight: 850;
+}
+
+.profile-name {
+  font-size: 36rpx;
+  font-weight: 820;
+}
+
+.profile-sub {
+  margin-top: 8rpx;
+  color: #75808a;
+  font-size: 25rpx;
+}
+
+.setting-list {
+  overflow: hidden;
+}
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22rpx;
+  padding: 24rpx;
+}
+
+.setting-row + .setting-row {
+  border-top: 1rpx solid #edf2f7;
+}
+
+.setting-label {
+  font-size: 28rpx;
+  font-weight: 750;
+}
+
+.setting-value {
+  color: #1c7c5b;
+  font-size: 25rpx;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.logic {
+  padding: 20rpx 24rpx;
+}
+
+.logic-step {
+  padding: 18rpx 0;
+  color: #334155;
+  font-size: 26rpx;
+  font-weight: 650;
+}
+
+.logic-step + .logic-step {
+  border-top: 1rpx solid #edf2f7;
+}
+
+.logout-btn {
+  margin-top: 28rpx;
+  color: #e11d48;
+}

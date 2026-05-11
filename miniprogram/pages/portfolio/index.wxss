@@ -1,0 +1,142 @@
+.page-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-top: 10rpx;
+}
+
+.page-title {
+  margin-top: 8rpx;
+  font-size: 46rpx;
+  font-weight: 840;
+}
+
+.page-subtitle {
+  margin-top: 8rpx;
+  font-size: 25rpx;
+}
+
+.add-btn {
+  height: 62rpx;
+  padding: 0 26rpx;
+  border-radius: 999rpx;
+  background: #1c7c5b;
+  color: #ffffff;
+  font-size: 24rpx;
+  font-weight: 760;
+}
+
+.portfolio-switch {
+  display: flex;
+  gap: 10rpx;
+  margin-top: 26rpx;
+  padding: 10rpx;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.switch-item {
+  padding: 16rpx 22rpx;
+  border-radius: 14rpx;
+  color: #6b7c88;
+  font-size: 25rpx;
+  font-weight: 700;
+}
+
+.switch-item.active {
+  background: #e7f3ed;
+  color: #1c7c5b;
+}
+
+.summary-panel {
+  margin-top: 18rpx;
+  padding: 28rpx;
+}
+
+.summary-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 24rpx;
+}
+
+.risk-badge {
+  width: 92rpx;
+  height: 92rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e7f3ed;
+  color: #1c7c5b;
+  font-size: 24rpx;
+  font-weight: 800;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16rpx;
+  margin-top: 24rpx;
+  font-size: 27rpx;
+  font-weight: 750;
+}
+
+.holding-list {
+  display: grid;
+  gap: 12rpx;
+}
+
+.holding-row {
+  display: grid;
+  grid-template-columns: 1.3fr 0.6fr 0.9fr;
+  gap: 18rpx;
+  align-items: center;
+  padding: 22rpx;
+}
+
+.holding-symbol {
+  font-size: 29rpx;
+  font-weight: 800;
+}
+
+.holding-name {
+  margin-top: 6rpx;
+  color: #6b7c88;
+  font-size: 23rpx;
+}
+
+.holding-mid,
+.holding-right {
+  text-align: right;
+  font-size: 25rpx;
+  font-weight: 730;
+}
+
+.exposure {
+  padding: 26rpx;
+}
+
+.exposure-row + .exposure-row {
+  margin-top: 22rpx;
+}
+
+.exposure-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 25rpx;
+  font-weight: 720;
+}
+
+.exposure-track {
+  height: 14rpx;
+  margin-top: 12rpx;
+  overflow: hidden;
+  border-radius: 999rpx;
+  background: #eef4f4;
+}
+
+.exposure-track view {
+  height: 100%;
+  border-radius: 999rpx;
+  background: #1c7c5b;
+}

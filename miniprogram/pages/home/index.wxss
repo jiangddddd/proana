@@ -1,0 +1,188 @@
+.home-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-top: 10rpx;
+}
+
+.home-title {
+  margin-top: 8rpx;
+  font-size: 46rpx;
+  font-weight: 840;
+}
+
+.home-subtitle {
+  margin-top: 8rpx;
+  font-size: 25rpx;
+}
+
+.sync-btn {
+  height: 62rpx;
+  padding: 0 26rpx;
+  border-radius: 999rpx;
+  border: 1rpx solid #dfe7e2;
+  background: #ffffff;
+  color: #1c7c5b;
+  font-size: 24rpx;
+  font-weight: 760;
+}
+
+.asset-hero {
+  position: relative;
+  margin-top: 28rpx;
+  padding: 34rpx 32rpx;
+  overflow: hidden;
+  border: 1rpx solid #dcebe2;
+  border-radius: 16rpx;
+  background: #ffffff;
+  color: #17232e;
+  box-shadow: 0 10rpx 28rpx rgba(23, 35, 46, 0.05);
+}
+
+.asset-label {
+  color: #75808a;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.asset-value {
+  margin-top: 18rpx;
+  font-size: 62rpx;
+  font-weight: 850;
+  letter-spacing: 0;
+}
+
+.asset-row {
+  display: flex;
+  gap: 28rpx;
+  margin-top: 18rpx;
+  font-size: 26rpx;
+  font-weight: 740;
+}
+
+.metric-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16rpx;
+  margin-top: 18rpx;
+}
+
+.metric {
+  padding: 24rpx;
+}
+
+.metric-name,
+.metric-desc {
+  color: #6b7c88;
+  font-size: 23rpx;
+}
+
+.metric-number {
+  margin: 12rpx 0;
+  font-size: 40rpx;
+  font-weight: 820;
+}
+
+.advisor {
+  padding: 26rpx;
+}
+
+.advisor-title {
+  font-size: 29rpx;
+  font-weight: 780;
+  line-height: 1.45;
+}
+
+.advisor-text {
+  margin-top: 12rpx;
+  color: #52616b;
+  font-size: 25rpx;
+  line-height: 1.65;
+}
+
+.section-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.text-action {
+  color: #1c7c5b;
+  font-size: 25rpx;
+  font-weight: 700;
+}
+
+.portfolio-list {
+  display: grid;
+  gap: 14rpx;
+}
+
+.portfolio-card {
+  padding: 26rpx;
+}
+
+.portfolio-top,
+.portfolio-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20rpx;
+}
+
+.portfolio-name {
+  font-size: 30rpx;
+  font-weight: 760;
+}
+
+.portfolio-desc {
+  margin-top: 8rpx;
+  color: #6b7c88;
+  font-size: 23rpx;
+  line-height: 1.5;
+}
+
+.risk-pill {
+  min-width: 76rpx;
+  height: 52rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999rpx;
+  background: #e7f3ed;
+  color: #1c7c5b;
+  font-size: 24rpx;
+  font-weight: 800;
+}
+
+.portfolio-bottom {
+  margin-top: 24rpx;
+}
+
+.portfolio-value {
+  font-size: 34rpx;
+  font-weight: 800;
+}
+
+.mini-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 7rpx;
+  width: 132rpx;
+  height: 68rpx;
+}
+
+.mini-bar {
+  flex: 1;
+  height: 68rpx;
+  display: flex;
+  align-items: flex-end;
+  border-radius: 999rpx;
+  background: #eef4f4;
+  overflow: hidden;
+}
+
+.mini-bar view {
+  width: 100%;
+  border-radius: 999rpx;
+  background: #1c7c5b;
+}

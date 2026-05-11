@@ -1,0 +1,136 @@
+page {
+  min-height: 100vh;
+  background: #f7f8f6;
+  color: #17232e;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+view,
+text,
+button,
+input {
+  box-sizing: border-box;
+}
+
+button {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  line-height: 1.2;
+}
+
+button::after {
+  border: 0;
+}
+
+.screen {
+  min-height: 100vh;
+  padding: 28rpx 28rpx 154rpx;
+}
+
+.muted {
+  color: #75808a;
+}
+
+.section-title {
+  margin: 32rpx 0 16rpx;
+  font-size: 31rpx;
+  font-weight: 760;
+  letter-spacing: 0;
+}
+
+.eyebrow {
+  color: #1c7c5b;
+  font-size: 22rpx;
+  font-weight: 760;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.panel {
+  border: 1rpx solid #e7ece8;
+  border-radius: 16rpx;
+  background: #ffffff;
+  box-shadow: 0 8rpx 24rpx rgba(23, 35, 46, 0.04);
+}
+
+.soft-panel {
+  border: 1rpx solid #dcebe2;
+  border-radius: 16rpx;
+  background: #f0f7f3;
+}
+
+.primary-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 84rpx;
+  padding: 0 32rpx;
+  border-radius: 999rpx;
+  background: #1c7c5b;
+  color: #ffffff;
+  font-size: 27rpx;
+  font-weight: 760;
+}
+
+.ghost-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 78rpx;
+  padding: 0 28rpx;
+  border: 1rpx solid #dfe7e2;
+  border-radius: 999rpx;
+  background: #ffffff;
+  color: #17232e;
+  font-size: 26rpx;
+  font-weight: 700;
+}
+
+.metric-value {
+  font-size: 46rpx;
+  font-weight: 820;
+  letter-spacing: 0;
+}
+
+.positive {
+  color: #1c7c5b;
+}
+
+.negative {
+  color: #e11d48;
+}
+
+.tabbar {
+  position: fixed;
+  left: 24rpx;
+  right: 24rpx;
+  bottom: calc(22rpx + env(safe-area-inset-bottom));
+  z-index: 30;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  padding: 10rpx;
+  border: 1rpx solid #e0e7e2;
+  border-radius: 16rpx;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 14rpx 36rpx rgba(23, 35, 46, 0.10);
+  backdrop-filter: blur(18rpx);
+}
+
+.tabbar-item {
+  height: 62rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16rpx;
+  color: #7d8790;
+  font-size: 23rpx;
+  font-weight: 700;
+}
+
+.tabbar-item.active {
+  background: #e7f3ed;
+  color: #1c7c5b;
+}

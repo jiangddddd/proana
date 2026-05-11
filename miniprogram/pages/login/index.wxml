@@ -1,0 +1,21 @@
+<view class="login-screen">
+  <view class="brand-panel">
+    <view class="brand-mark">PA</view>
+    <view class="brand-name">ProAna</view>
+    <view class="brand-line">个人投资者的智能资产管家</view>
+    <view class="brand-copy">每天把资产结构、收益来源、风险变化和明日关注讲清楚。</view>
+  </view>
+
+  <view class="login-card">
+    <view class="field-label">后端服务地址</view>
+    <input class="base-input" value="{{baseUrl}}" placeholder="http://127.0.0.1:8000" bindinput="onBaseUrlInput" />
+    <view class="field-help">本地开发时可先关闭微信开发者工具的域名校验。</view>
+
+    <button class="primary-btn login-btn" loading="{{loading}}" bindtap="handleWechatLogin">
+      微信一键登录
+    </button>
+    <button class="ghost-btn preview-btn" bindtap="enterPreview">先预览前端界面</button>
+  </view>
+
+  <view wx:if="{{error}}" class="error-text">{{error}}</view>
+</view>

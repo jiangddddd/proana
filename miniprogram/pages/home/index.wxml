@@ -1,0 +1,73 @@
+<view class="screen">
+  <view class="home-head">
+    <view>
+      <view class="eyebrow">ProAna</view>
+      <view class="home-title">资产总览</view>
+      <view class="muted home-subtitle">先看账户发生了什么，再看细节。</view>
+    </view>
+    <button class="sync-btn" bindtap="loadDashboard">同步</button>
+  </view>
+
+  <view class="asset-hero">
+    <view class="asset-label">总资产</view>
+    <view class="asset-value">{{summary.totalAssets}}</view>
+    <view class="asset-row">
+      <view class="{{summary.dailyTone}}">今日 {{summary.dailyPnl}}</view>
+      <view class="{{summary.totalTone}}">累计 {{summary.totalPnl}}</view>
+    </view>
+  </view>
+
+  <view class="metric-row">
+    <view class="metric panel">
+      <view class="metric-name">风险评分</view>
+      <view class="metric-number">{{summary.riskScore}}</view>
+      <view class="metric-desc">越高越需优先处理</view>
+    </view>
+    <view class="metric panel">
+      <view class="metric-name">持仓数量</view>
+      <view class="metric-number">{{summary.holdings}}</view>
+      <view class="metric-desc">跨组合汇总</view>
+    </view>
+  </view>
+
+  <view class="section-title">今日管家建议</view>
+  <view class="advisor soft-panel">
+    <view class="advisor-title">{{summary.oneLine}}</view>
+    <view class="advisor-text">{{summary.watchText}}</view>
+  </view>
+
+  <view class="section-line">
+    <view class="section-title">我的组合</view>
+    <button class="text-action" bindtap="goPortfolio">全部</button>
+  </view>
+  <view class="portfolio-list">
+    <view wx:for="{{portfolios}}" wx:key="id" class="portfolio-card panel" data-id="{{item.id}}" bindtap="openPortfolio">
+      <view class="portfolio-top">
+        <view>
+          <view class="portfolio-name">{{item.name}}</view>
+          <view class="portfolio-desc">{{item.summary}}</view>
+        </view>
+        <view class="risk-pill">{{item.risk}}</view>
+      </view>
+      <view class="portfolio-bottom">
+        <view>
+          <view class="portfolio-value">{{item.valueText}}</view>
+          <view class="{{item.dailyTone}}">{{item.dailyText}}</view>
+        </view>
+        <view class="mini-bars">
+          <view wx:for="{{item.bars}}" wx:for-item="bar" wx:key="index" class="mini-bar">
+            <view style="height: {{bar}}%;"></view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="tabbar">
+    <view class="tabbar-item active">首页</view>
+    <view class="tabbar-item" bindtap="goPortfolio">组合</view>
+    <view class="tabbar-item" bindtap="goReport">日报</view>
+    <view class="tabbar-item" bindtap="goRisk">风险</view>
+    <view class="tabbar-item" bindtap="goProfile">我的</view>
+  </view>
+</view>

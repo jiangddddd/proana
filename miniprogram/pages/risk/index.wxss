@@ -1,0 +1,117 @@
+.risk-head {
+  padding-top: 10rpx;
+}
+
+.risk-title {
+  margin-top: 8rpx;
+  font-size: 46rpx;
+  font-weight: 840;
+}
+
+.risk-subtitle {
+  margin-top: 8rpx;
+  font-size: 25rpx;
+}
+
+.risk-score {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 26rpx;
+  padding: 30rpx;
+}
+
+.score-value {
+  margin-top: 8rpx;
+  font-size: 58rpx;
+  font-weight: 850;
+}
+
+.score-ring {
+  width: 126rpx;
+  height: 126rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 10rpx solid #1c7c5b;
+  border-radius: 50%;
+  color: #1c7c5b;
+  font-size: 24rpx;
+  font-weight: 800;
+}
+
+.risk-list {
+  display: grid;
+  gap: 14rpx;
+}
+
+.risk-card {
+  padding: 26rpx;
+}
+
+.risk-card-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 22rpx;
+}
+
+.risk-name {
+  margin-bottom: 8rpx;
+  font-size: 30rpx;
+  font-weight: 760;
+}
+
+.risk-number {
+  color: #1c7c5b;
+  font-size: 36rpx;
+  font-weight: 840;
+}
+
+.risk-track {
+  height: 14rpx;
+  margin-top: 20rpx;
+  overflow: hidden;
+  border-radius: 999rpx;
+  background: #eef4f4;
+}
+
+.risk-track view {
+  height: 100%;
+  border-radius: 999rpx;
+  background: #1c7c5b;
+}
+
+.risk-action {
+  margin-top: 18rpx;
+  color: #52616b;
+  font-size: 24rpx;
+  line-height: 1.55;
+}
+
+.event-list {
+  display: grid;
+  gap: 14rpx;
+}
+
+.event-row {
+  padding: 24rpx;
+}
+
+.event-type {
+  color: #1c7c5b;
+  font-size: 22rpx;
+  font-weight: 800;
+}
+
+.event-title {
+  margin-top: 8rpx;
+  font-size: 28rpx;
+  font-weight: 760;
+}
+
+.event-content {
+  margin-top: 8rpx;
+  color: #52616b;
+  font-size: 24rpx;
+  line-height: 1.6;
+}

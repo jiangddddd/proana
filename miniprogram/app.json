@@ -1,0 +1,19 @@
+{
+  "pages": [
+    "pages/login/index",
+    "pages/home/index",
+    "pages/portfolio/index",
+    "pages/report/index",
+    "pages/risk/index",
+    "pages/profile/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "ProAna",
+    "navigationBarBackgroundColor": "#f7f8f6",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f7f8f6",
+    "backgroundTextStyle": "dark"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

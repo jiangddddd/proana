@@ -1,0 +1,85 @@
+.report-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 34rpx 30rpx;
+  border: 1rpx solid #dcebe2;
+  border-radius: 16rpx;
+  background: #ffffff;
+  color: #17232e;
+  box-shadow: 0 10rpx 28rpx rgba(23, 35, 46, 0.05);
+}
+
+.report-title {
+  margin-top: 12rpx;
+  font-size: 44rpx;
+  font-weight: 840;
+}
+
+.report-date {
+  margin-top: 10rpx;
+  color: #1c7c5b;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.report-summary {
+  margin-top: 30rpx;
+  font-size: 29rpx;
+  font-weight: 760;
+  line-height: 1.55;
+}
+
+.quote-panel {
+  margin-top: 20rpx;
+  padding: 26rpx;
+}
+
+.quote-label {
+  color: #1c7c5b;
+  font-size: 23rpx;
+  font-weight: 750;
+}
+
+.quote-text {
+  margin-top: 10rpx;
+  font-size: 30rpx;
+  font-weight: 790;
+  line-height: 1.5;
+}
+
+.report-list {
+  display: grid;
+  gap: 14rpx;
+}
+
+.report-section {
+  display: grid;
+  grid-template-columns: 58rpx 1fr;
+  gap: 18rpx;
+  padding: 24rpx;
+}
+
+.section-index {
+  width: 52rpx;
+  height: 52rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e7f3ed;
+  color: #1c7c5b;
+  font-size: 23rpx;
+  font-weight: 800;
+}
+
+.section-name {
+  font-size: 30rpx;
+  font-weight: 760;
+}
+
+.section-content {
+  margin-top: 10rpx;
+  color: #52616b;
+  font-size: 25rpx;
+  line-height: 1.65;
+}

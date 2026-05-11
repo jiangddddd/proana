@@ -1,0 +1,32 @@
+<view class="screen">
+  <view class="report-hero">
+    <view class="eyebrow">Daily Report</view>
+    <view class="report-title">今日资产日报</view>
+    <view class="report-date">{{report.date}}</view>
+    <view class="report-summary">{{report.headline}}</view>
+  </view>
+
+  <view class="quote-panel soft-panel">
+    <view class="quote-label">一句话建议</view>
+    <view class="quote-text">{{report.oneLine}}</view>
+  </view>
+
+  <view class="section-title">日报正文</view>
+  <view class="report-list">
+    <view wx:for="{{sections}}" wx:key="title" class="report-section panel">
+      <view class="section-index">{{index + 1}}</view>
+      <view class="section-body">
+        <view class="section-name">{{item.title}}</view>
+        <view class="section-content">{{item.content}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="tabbar">
+    <view class="tabbar-item" bindtap="goHome">首页</view>
+    <view class="tabbar-item" bindtap="goPortfolio">组合</view>
+    <view class="tabbar-item active">日报</view>
+    <view class="tabbar-item" bindtap="goRisk">风险</view>
+    <view class="tabbar-item" bindtap="goProfile">我的</view>
+  </view>
+</view>

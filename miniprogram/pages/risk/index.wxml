@@ -1,0 +1,49 @@
+<view class="screen">
+  <view class="risk-head">
+    <view class="eyebrow">Risk Center</view>
+    <view class="risk-title">风险中心</view>
+    <view class="muted risk-subtitle">把风险拆成可以理解、可以行动的模块。</view>
+  </view>
+
+  <view class="risk-score panel">
+    <view>
+      <view class="muted">综合风险</view>
+      <view class="score-value">{{score}}</view>
+    </view>
+    <view class="score-ring">
+      <view>{{scoreLabel}}</view>
+    </view>
+  </view>
+
+  <view class="section-title">专项体检</view>
+  <view class="risk-list">
+    <view wx:for="{{modules}}" wx:key="title" class="risk-card panel">
+      <view class="risk-card-head">
+        <view>
+          <view class="risk-name">{{item.title}}</view>
+          <view class="muted">{{item.desc}}</view>
+        </view>
+        <view class="risk-number">{{item.score}}</view>
+      </view>
+      <view class="risk-track"><view style="width: {{item.score}}%;"></view></view>
+      <view class="risk-action">建议动作：{{item.action}}</view>
+    </view>
+  </view>
+
+  <view class="section-title">最新风险事件</view>
+  <view class="event-list">
+    <view wx:for="{{events}}" wx:key="id" class="event-row soft-panel">
+      <view class="event-type">{{item.type}}</view>
+      <view class="event-title">{{item.title}}</view>
+      <view class="event-content">{{item.content}}</view>
+    </view>
+  </view>
+
+  <view class="tabbar">
+    <view class="tabbar-item" bindtap="goHome">首页</view>
+    <view class="tabbar-item" bindtap="goPortfolio">组合</view>
+    <view class="tabbar-item" bindtap="goReport">日报</view>
+    <view class="tabbar-item active">风险</view>
+    <view class="tabbar-item" bindtap="goProfile">我的</view>
+  </view>
+</view>

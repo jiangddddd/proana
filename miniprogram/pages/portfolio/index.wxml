@@ -1,0 +1,77 @@
+<view class="screen">
+  <view class="page-head">
+    <view>
+      <view class="eyebrow">Portfolio</view>
+      <view class="page-title">组合与持仓</view>
+      <view class="muted page-subtitle">先看组合结构，再看单个标的。</view>
+    </view>
+    <button class="add-btn">新增</button>
+  </view>
+
+  <view class="portfolio-switch panel">
+    <view wx:for="{{portfolios}}" wx:key="id" class="switch-item {{item.id === selectedId ? 'active' : ''}}" data-id="{{item.id}}" bindtap="selectPortfolio">
+      {{item.name}}
+    </view>
+  </view>
+
+  <view class="summary-panel panel">
+    <view class="summary-top">
+      <view>
+        <view class="muted">当前组合市值</view>
+        <view class="metric-value">{{detail.totalValue}}</view>
+      </view>
+      <view class="risk-badge">{{detail.riskScore}}</view>
+    </view>
+    <view class="summary-grid">
+      <view>
+        <view class="muted">今日盈亏</view>
+        <view class="{{detail.dailyTone}}">{{detail.dailyPnl}}</view>
+      </view>
+      <view>
+        <view class="muted">累计收益</view>
+        <view class="{{detail.totalTone}}">{{detail.totalPnl}}</view>
+      </view>
+      <view>
+        <view class="muted">阶段回撤</view>
+        <view>{{detail.drawdown}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="section-title">持仓明细</view>
+  <view class="holding-list">
+    <view wx:for="{{holdings}}" wx:key="id" class="holding-row panel">
+      <view class="holding-main">
+        <view class="holding-symbol">{{item.symbol}}</view>
+        <view class="holding-name">{{item.name}}</view>
+      </view>
+      <view class="holding-mid">
+        <view class="muted">仓位</view>
+        <view>{{item.position}}</view>
+      </view>
+      <view class="holding-right">
+        <view class="{{item.tone}}">{{item.pnl}}</view>
+        <view class="muted">{{item.returnText}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="section-title">行业暴露</view>
+  <view class="exposure panel">
+    <view wx:for="{{industries}}" wx:key="label" class="exposure-row">
+      <view class="exposure-head">
+        <text>{{item.label}}</text>
+        <text>{{item.value}}</text>
+      </view>
+      <view class="exposure-track"><view style="width: {{item.width}}%;"></view></view>
+    </view>
+  </view>
+
+  <view class="tabbar">
+    <view class="tabbar-item" bindtap="goHome">首页</view>
+    <view class="tabbar-item active">组合</view>
+    <view class="tabbar-item" bindtap="goReport">日报</view>
+    <view class="tabbar-item" bindtap="goRisk">风险</view>
+    <view class="tabbar-item" bindtap="goProfile">我的</view>
+  </view>
+</view>

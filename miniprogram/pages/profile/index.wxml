@@ -1,0 +1,37 @@
+<view class="screen">
+  <view class="profile-card">
+    <view class="avatar">{{avatarText}}</view>
+    <view>
+      <view class="profile-name">{{user.nickname}}</view>
+      <view class="profile-sub">ProAna 个人资产管家</view>
+    </view>
+  </view>
+
+  <view class="section-title">偏好设置</view>
+  <view class="setting-list panel">
+    <view wx:for="{{settings}}" wx:key="label" class="setting-row">
+      <view>
+        <view class="setting-label">{{item.label}}</view>
+        <view class="muted">{{item.desc}}</view>
+      </view>
+      <view class="setting-value">{{item.value}}</view>
+    </view>
+  </view>
+
+  <view class="section-title">账号与安全</view>
+  <view class="logic panel">
+    <view class="logic-step">微信账号已绑定</view>
+    <view class="logic-step">登录状态自动保护</view>
+    <view class="logic-step">资产数据仅用于生成你的账户分析</view>
+  </view>
+
+  <button class="ghost-btn logout-btn" bindtap="handleLogout">退出登录</button>
+
+  <view class="tabbar">
+    <view class="tabbar-item" bindtap="goHome">首页</view>
+    <view class="tabbar-item" bindtap="goPortfolio">组合</view>
+    <view class="tabbar-item" bindtap="goReport">日报</view>
+    <view class="tabbar-item" bindtap="goRisk">风险</view>
+    <view class="tabbar-item active">我的</view>
+  </view>
+</view>
